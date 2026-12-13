@@ -1,0 +1,14 @@
+{
+  "revised": {
+    "files": 7020,
+    "bytes": 6013992563,
+    "lines": 434361,
+    "sha256": "126404e57b627d99360104ddfb3e4badc28a530ff76cb86b11b161c20788402c"
+  },
+  "remaining_fermat": {
+    "files": 6923,
+    "bytes": 6012190218,
+    "lines": 417892,
+    "sha256": "2d365d18f59790034c355a6e2fc410ef9a89c00cc17872f7732fb8358ef8e093"
+  }
+}

@@ -1,0 +1,3 @@
+'FactorialCircuit.pool_from_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.all_meet' depends on axioms: [propext]
+'FactorialCircuit.all_composite' depends on axioms: [propext, Quot.sound]

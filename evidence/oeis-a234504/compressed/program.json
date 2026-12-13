@@ -1,0 +1,21 @@
+{
+  "gates": 13754,
+  "depth": 3540,
+  "gate_counts": {
+    "+": 2207,
+    "-": 3648,
+    "*": 7899
+  },
+  "outputs": [
+    10314,
+    10317,
+    13755
+  ],
+  "scalar_bits": 465,
+  "pairs": 603,
+  "support": 1229,
+  "primes_tested": 1229,
+  "first_miss": null,
+  "nonzero_mod": 83869,
+  "residue": 66767
+}

@@ -1,0 +1,5 @@
+'Sun.Compact.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun.Compact.block_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun.Compact.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun.Compact.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Smoke test passed, including the curve divisor cover and all 53 short cycles, 16 splits and one Fermat witness.

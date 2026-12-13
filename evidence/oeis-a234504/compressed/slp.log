@@ -1,0 +1,5 @@
+{'gates': 13754, 'depth': 3540, 'gate_counts': {'+': 2207, '-': 3648, '*': 7899}, 'outputs': [10314, 10317, 13755], 'scalar_bits': 465, 'pairs': 603}
+independent circuit comparisons 140
+coverage 1229 of 1229 first miss None first uncovered []
+larger hits [9907, 9923, 9929, 9931, 9941, 9949, 9967, 9973]
+verified modulo each hit 31

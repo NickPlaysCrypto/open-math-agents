@@ -1,0 +1,2 @@
+'Sun.Compact.leftover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun.Compact.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

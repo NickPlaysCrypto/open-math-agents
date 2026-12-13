@@ -1,0 +1,50 @@
+{'gates': 12574, 'depth': 3103, 'counts': {'+': 1643, '*': 7849, '-': 3082}, 'base_gates': 12570, 'output': 12575}
+root modulus bits 177112
+checking Height
+'FactorialCircuit.bound' depends on axioms: [propext]
+'FactorialCircuit.attain' depends on axioms: [propext]
+'FactorialCircuit.depth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking PrimeBand
+'FactorialCircuit.central_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.primorial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.band_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Scope
+'FactorialCircuit.clean_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.proper_hit' depends on axioms: [propext, Quot.sound]
+'FactorialCircuit.prime_on_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.half_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.half_cover_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking PowerLift
+'FactorialCircuit.lift_to_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Formula
+
+checking Sound
+'FactorialCircuit.E.available' depends on axioms: [propext]
+'FactorialCircuit.E.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.E.divides_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Finalize
+'FactorialCircuit.fourth_value' depends on axioms: [propext]
+'FactorialCircuit.packageResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Expression
+
+checking Evaluation
+'FactorialCircuit.depth_eq' does not depend on any axioms
+'FactorialCircuit.nonzero_mod' does not depend on any axioms
+'FactorialCircuit.main_mod' does not depend on any axioms
+checking Cutoff
+'FactorialCircuit.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.required_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Edge
+'FactorialCircuit.output_depth' does not depend on any axioms
+'FactorialCircuit.small_check' depends on axioms: [propext]
+'FactorialCircuit.next_check' does not depend on any axioms
+checking Verified
+'FactorialCircuit.fails_after_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.misses_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.verified_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Collective
+'FactorialCircuit.pool_from_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialCircuit.all_meet' depends on axioms: [propext]
+'FactorialCircuit.all_composite' depends on axioms: [propext, Quot.sound]
+Circuit theorems passed.

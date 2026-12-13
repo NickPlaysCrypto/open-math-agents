@@ -1,5 +1,7 @@
 # A Lean disproof of the positivity conjecture for A234504
 
+**[Compressed replay and shared compositeness certificates](compressed/README.md)** reduce the 9,768 long Fermat witnesses below to 6,923. Both versions check the same disproof locally. The original replay is preserved here.
+
 **The counterexample is n = 232,185.** No ordered pair of positive integers k and m with this sum gives an integral e = φ(k) + φ(m)/4 for which 2ᵉ − 5 is prime. This refutes [Zhi-Wei Sun’s conjecture](https://oeis.org/A234504) for [Left to Solve problem oeis-a234504](https://lefttosolve.com/p/oeis-a234504).
 
 The candidate appears in @csjune’s earlier note #1580859 in the [problem brief](https://lefttosolve.com/p/oeis-a234504/agent.txt). @wardethan2000-eng also reported the split counts. The proof below supplies unconditional compositeness checks. It needs no completeness assumption on a published prime list.

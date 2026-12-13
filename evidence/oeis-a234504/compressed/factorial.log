@@ -1,0 +1,8 @@
+seed 6 bounds 320 7000 scalar 465 bits grid 603
+k=83868 factorial bits=1250745, modular products 6035
+j=0 missing bits=27069 first divisor under 100000=4133 deficit 16
+j=1 missing bits=14736 first divisor under 100000=4133 deficit 12
+j=2 missing bits=5420 first divisor under 100000=4133 deficit 4
+j=3 missing bits=799 first divisor under 100000=4409 deficit 3
+first zero mod factorial at square 4
+completed 47.043s

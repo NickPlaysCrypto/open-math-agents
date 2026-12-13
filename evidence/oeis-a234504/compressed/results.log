@@ -1,0 +1,2 @@
+verified modulo each hit 31
+{'initial': 6954, 'stage1': 3, 'stage2_only': 28, 'new': 31, 'splits': 99, 'saved': 2860776, 'left': 6923, 'squares': 728190770, 'min_factor': 101282969911, 'max_factor': 1836307543614911, 'initial_bounds': {'factorial_depth_sum': 731148658, 'prime_support_depth_sum': 731051546, 'half_depth_sum': 365525773}, 'tested': 9592, 'missed': 74, 'primes_covered_through_83868': 8179, 'first_miss': 83869, 'final_residue': 69969}
